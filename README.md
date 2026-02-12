@@ -1,0 +1,1 @@
+Backend of a web application that displays the current and forecasted energy mix of the UK using an external API and calculates the optimal time window for charging an electric car in terms of cleam energy in the next two days, depending on the length of this window peivided by the user.
